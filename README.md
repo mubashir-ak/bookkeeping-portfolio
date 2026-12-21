@@ -22,4 +22,4 @@ Work samples by **Mubashir Attakulayan, M.Com**, freelance bookkeeper and NGO do
 Zoho Books · Microsoft Excel · Google Sheets · Microsoft Word
 
 ## Contact
-Hire me on Upwork: [UPWORK PROFILE LINK]
+Hire me on Upwork: https://www.upwork.com/freelancers/~0172cee66fa473bccc
