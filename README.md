@@ -6,6 +6,13 @@ Work samples by **Mubashir AK, M.Com**: remote bookkeeper and Excel MIS speciali
 
 > **All samples use fictional data.** "Kayal Traders", "Nilavu Learning Trust" and every name, amount and figure here are made up for illustration. No client or employer data is used.
 
+## ⭐ Featured: one shop, one month
+A fictional shop's October books, from bills to a one-page owner report: bank reconciliation, 5 errors found and fixed, P&L budget vs. actual, receivables ageing and a 6-month trend.
+
+[![Owner report](one-shop-one-month/dashboard.png)](one-shop-one-month/)
+
+➡️ **[See the full project](one-shop-one-month/)** · 📊 [Download the Excel workbook](one-shop-one-month/Kayal-Traders-October-month-end.xlsx)
+
 ## What I do (remote)
 - Bookkeeping in Zoho Books and Excel
 - Monthly bank reconciliation
@@ -14,7 +21,7 @@ Work samples by **Mubashir AK, M.Com**: remote bookkeeper and Excel MIS speciali
 - Invoice, receipt and voucher formats
 - Excel templates that save you time every month
 
-## Samples
+## More samples
 | File | What it shows |
 |---|---|
 | [Bookkeeping-02-monthly-MIS.xlsx](Bookkeeping-02-monthly-MIS.xlsx) | Monthly MIS for a small trading business: P&L budget vs. actual with variance, receivables ageing |
