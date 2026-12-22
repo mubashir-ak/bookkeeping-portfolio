@@ -2,7 +2,7 @@
 
 **Clean books. Clear numbers. Every month, on time.**
 
-Work samples by **Mubashir Attakulayan, M.Com**: remote bookkeeper and Excel MIS specialist for small businesses, startups and growing teams.
+Work samples by **Mubashir AK, M.Com**: remote bookkeeper and Excel MIS specialist for small businesses, startups and growing teams.
 
 > **All samples use fictional data.** "Kayal Traders", "Nilavu Learning Trust" and every name, amount and figure here are made up for illustration. No client or employer data is used.
 
