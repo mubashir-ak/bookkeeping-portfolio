@@ -38,7 +38,7 @@ Clear written procedures behind the numbers:
 
 ## Why work with me
 - 6 years of hands-on accounts and operations experience
-- M.Com and B.Com, Bangalore University
+- M.Com, B.Com
 - Audit-ready records with clear documentation
 - English, Malayalam, Urdu and Arabic: clients in India and the Gulf
 
